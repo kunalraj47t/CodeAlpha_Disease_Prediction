@@ -1,0 +1,7 @@
+dataset,variant,folds,validation_rows,inputs,min_outputs,max_outputs,missing_before,unseen,nonfinite_after
+heart,scaled,5,242,13,27,28,2,1,0
+heart,unscaled,5,242,13,27,28,2,1,0
+diabetes,scaled,5,200,16,31,31,0,0,0
+diabetes,unscaled,5,200,16,31,31,0,0,0
+breast_cancer,scaled,5,455,30,30,30,0,0,0
+breast_cancer,unscaled,5,455,30,30,30,0,0,0

@@ -1,0 +1,15 @@
+column,dtype,role,distinct_observed,missing,missing_pct
+age,int64,measurement,40,0,0.0
+sex,int64,category,2,0,0.0
+cp,int64,category,4,0,0.0
+trestbps,int64,measurement,46,0,0.0
+chol,int64,measurement,131,0,0.0
+fbs,int64,category,2,0,0.0
+restecg,int64,category,3,0,0.0
+thalach,int64,measurement,84,0,0.0
+exang,int64,category,2,0,0.0
+oldpeak,float64,measurement,37,0,0.0
+slope,int64,category,3,0,0.0
+ca,float64,category,4,1,0.4132231404958678
+thal,float64,category,3,1,0.4132231404958678
+target,int64,target,2,0,0.0

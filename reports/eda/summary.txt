@@ -1,0 +1,39 @@
+EDA | Only duplicate and split counts refer to the full input. All other statistics use training data.
+
+Heart disease (UCI 45)
+  303 source rows, 0 exact duplicates removed, 242 for training, 61 reserved for testing.
+  Training features — 5 measurements, 8 categories.
+  Storage types — {'int64': 10, 'float64': 3}
+  Missing entries by column — {'ca': 1, 'thal': 1}
+  Training rows with matching features and conflicting labels — 0
+  Class 0 — 131 (54.1%). Class 1 — 111 (45.9%).
+  Most IQR flags by measurement (up to 3) — {'trestbps': 6, 'chol': 5, 'oldpeak': 4}
+  Rows with any IQR flag — 15 total. Class 0 — 6 (4.6%). Class 1 — 9 (8.1%).
+  Largest absolute correlations with class 1 — thal=3.0 (-0.547), thal=7.0 (+0.522), cp=4 (+0.487)
+  Measurement pairs with |r| >= 0.90 — 0
+
+Early stage diabetes (UCI 529)
+  520 source rows, 269 exact duplicates removed, 200 for training, 51 reserved for testing.
+  Training features — 1 measurements, 15 categories.
+  Storage types — {'object': 15, 'int64': 1}
+  Missing entries by column — none
+  Training rows with matching features and conflicting labels — 0
+  Class 0 — 62 (31.0%). Class 1 — 138 (69.0%).
+  Most IQR flags by measurement (up to 3) — {'age': 1}
+  Rows with any IQR flag — 1 total. Class 0 — 0 (0.0%). Class 1 — 1 (0.7%).
+  Largest absolute correlations with class 1 — polyuria=Yes (+0.625), polydipsia=Yes (+0.605), sudden_weight_loss=Yes (+0.417)
+  Measurement pairs with |r| >= 0.90 — 0
+
+Breast cancer (malignancy) (UCI 17)
+  569 source rows, 0 exact duplicates removed, 455 for training, 114 reserved for testing.
+  Training features — 30 measurements, 0 categories.
+  Storage types — {'float64': 30}
+  Missing entries by column — none
+  Training rows with matching features and conflicting labels — 0
+  Class 0 — 285 (62.6%). Class 1 — 170 (37.4%).
+  Most IQR flags by measurement (up to 3) — {'area2': 53, 'perimeter2': 34, 'radius2': 31}
+  Rows with any IQR flag — 135 total. Class 0 — 46 (16.1%). Class 1 — 89 (52.4%).
+  Largest absolute correlations with class 1 — concave_points3 (+0.786), perimeter3 (+0.783), radius3 (+0.778)
+  Measurement pairs with |r| >= 0.90 — 21. Examples — radius1 / perimeter1 (+0.998), radius3 / perimeter3 (+0.994), radius1 / area1 (+0.987)
+
+IQR flags are for review only. Correlations describe associations, not causes or model importance. Educational use only.

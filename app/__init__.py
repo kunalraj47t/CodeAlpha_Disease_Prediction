@@ -1,0 +1,1 @@
+"""Educational disease prediction interface."""
