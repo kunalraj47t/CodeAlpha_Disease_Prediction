@@ -1,5 +1,7 @@
 # CodeAlpha · Disease Prediction System
 
+[**Open the live Streamlit app**](https://kunalraj-codealpha-disease-prediction.streamlit.app/)
+
 This internship project explores three separate binary classification tasks. The
 goal is to estimate how likely a record is to have the positive label in its
 source dataset. Each task uses different inputs and has its own target.
@@ -33,7 +35,7 @@ See [Phase 5](#phase-5--streamlit-app) for deployment and testing.
 EDA, preprocessing, model selection and final evaluation are complete for all
 three UCI datasets. The first run reserved the test rows before exploratory
 analysis. Phase 4 opened these partitions only after saving all three calibrated
-models and thresholds. The Streamlit app runs locally.
+models and thresholds. The Streamlit app runs locally and on Community Cloud.
 
 | UCI source | Class 0 | Class 1 |
 | --- | --- | --- |
